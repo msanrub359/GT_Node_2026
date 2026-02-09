@@ -1,0 +1,20 @@
+{
+  "curso": "Programación Web",
+  "alumnos": [
+    {
+      "id": 1,
+      "nombre": "Ana García",
+      "calificaciones": [8, 9, 8, 9]
+    },
+    {
+      "id": 2,
+      "nombre": "Carlos López",
+      "calificaciones": [10, 8, 10, 8]
+    },
+    {
+      "id": 3,
+      "nombre": "María Rodríguez",
+      "calificaciones": [5, 9, 6, 4]
+    }
+  ]
+}
